@@ -11,7 +11,7 @@ export const ClockWeather = () => {
   const [time, setTime] = useState(new Date());
   const [weather, setWeather] = useState<Weather>(null);
 
-  const API_KEY = "3e4e0e7df3efe113c1647f6180816c45"; // Replace with your OpenWeatherMap API key
+  const API_KEY = import.meta.env.VITE_API_KEY; // Replace with your OpenWeatherMap API key
   const CITY = "Coimbatore";
   const UNITS = "metric"; // Celsius
 
