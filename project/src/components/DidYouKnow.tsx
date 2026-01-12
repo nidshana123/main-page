@@ -25,7 +25,7 @@ const DidYouKnow = () => {
       setFact(cached.fact);
     } else {
       axios
-        .get<{ text: string }>('https://uselessfacts.jsph.pl/api/v2/facts/random?language=en')
+        .get<{ text: string }>('https://api.api-ninjas.com/v1/facts')
         .then(res => {
           const newFact = res.data.text;
           setFact(newFact);
